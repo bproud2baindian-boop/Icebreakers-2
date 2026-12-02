@@ -1,2 +1,2 @@
-# Icebreakers-2
+# Icebreakers
 Different Icebreakers from Scrum group 
